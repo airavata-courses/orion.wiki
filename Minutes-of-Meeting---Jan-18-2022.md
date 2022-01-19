@@ -21,3 +21,6 @@ Finally, every feature would have a branch off of `dev` for it, and then be merg
 - Initial design for microservices and UI
 
 
+#### Design Document
+
+![Design MicroServices](https://raw.githubusercontent.com/orangatun/tmp/main/design_document_microservices_Jan182022.png?token=GHSAT0AAAAAABQUOJ4AQGYV7L7NDT5M46RUYPHUHPQ)
