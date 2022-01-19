@@ -23,7 +23,7 @@ Finally, every feature would have a branch off of `dev` for it, and then be merg
 
 #### Design Documents
 
-##### Microservices Design
+##### Architectural Design
 
 ![Design MicroServices](https://github.com/orangatun/tmp/blob/aa4c3bc4d62b5d9dfe55e076811fea6c4307e885/design_document_microservices_jan182022.png)
 
