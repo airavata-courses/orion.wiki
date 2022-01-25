@@ -1,4 +1,4 @@
-What is Registry here ?
+## What is Registry here ?
 		- Registry is  database where the log details are maintained
 		- For every user session we maintain a unique record 
 		- Every requests and response to every services in the system (UI, API gateway and the microservices) during every session is recorded
@@ -15,7 +15,7 @@ What is Registry here ?
 
 
 
-**Take away: **  UI has two screens namely:
+### Take away: UI has two screens namely:
           - one for login using SSO.
           - A page with 4 UI components ; Output can be displayed in the same page or a new page altogether( its a design decision)
           - The API request from UI happen only once which is during this phase . After this no API request is made from UI
