@@ -6,20 +6,21 @@ What is Registry here ?
 	
 
 # End to end Flow :	
-
-
 ## 1. First Step : User interaction with the UI
 	-User inputs Date 
 	-User inputs the Time
 	-User inputs NEXRAD station name 
 	-User Clicks a button  "Diagnose current atmospheric Conditions" that triggers  API request to "API Gateway"
 	
+
+
+
 **Take away: **  UI has two screens namely:
           - one for login using SSO.
           - A page with 4 UI components ; Output can be displayed in the same page or a new page altogether( its a design decision)
           - The API request from UI happen only once which is during this phase . After this no API request is made from UI
 			
-		
+	
 		
 ## 2.  Second Step: API call to the Data Ingester from API Gateway
 	- Data Ingestor Receives the User input and verifies if its right and return an acknowledgment ( ack to api gateway or updating registry record with ack ? not sure)
