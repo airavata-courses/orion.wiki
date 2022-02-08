@@ -1,1 +1,1 @@
-![UI Mockup](https://github.com/airavata-courses/orion/blob/a1-documents/napkinDiagram/Final.pdf)
+![Napkin Diagram ] (https://github.com/airavata-courses/orion/blob/a1-documents/napkinDiagram/Final.pdf)
