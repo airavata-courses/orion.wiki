@@ -7,7 +7,7 @@
 
 ## User Interface:
 -The front end was developed using React  
--Google Auth  has been implemented for easy Sign on 
+-Google Auth  has been implemented for easy Sign on.
 -The front end sends an API request to the API Gateway which routes the request to the intended microservice 
 
 ##API Gateway : 
