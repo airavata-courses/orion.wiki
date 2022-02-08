@@ -1,1 +1,1 @@
-![Napkin Diagram ] (https://github.com/airavata-courses/orion/blob/a1-documents/napkinDiagram/a1-napkinDiagram.png?raw=true)
+![Napkin Diagram](https://github.com/airavata-courses/orion/blob/a1-documents/napkinDiagram/a1-napkinDiagram.png?raw=true)
