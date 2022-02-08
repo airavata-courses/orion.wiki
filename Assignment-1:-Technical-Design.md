@@ -32,9 +32,6 @@
 - Request is received from the API Gateway with the Ingestor's response list
 - The response from this Microservice is the plot of reflectivity which is plot using the PyArt library in Python
 
-## End to End Flow : 
-- A post request is sent to the Gateway
-- The ga
 
 
 
