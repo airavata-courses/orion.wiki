@@ -12,14 +12,15 @@
 - Once the requested data is generated at the backend  the gateway routes the response back to the UI and the user is able to see the requested reflectivity graph
 
 ## API Gateway : 
- - The API Gateway has been built using Express js(java script)
- - Every interaction to the UI  and between the backend services happens only through the UI . 
-
-
+- The API Gateway is built using ExpressJS.
+- Interaction among the individual microservices and with the UI takes place with the gateway.
+- A Registry microservice is directly connected to the API Gateway microservice.
+- The API gateway updates the request and response details in the Registry microservice.
 
 ## Registry Microservice : 
-- The registry has been built using the Spring Boot Framework (java)
-- The registry takes care of the database update of the audit trails 
+- The registry microservice is built using Spring Boot.
+- Request and Response details are updated at the Registry microservice.
+- This microservice has a dependency on MySQL and requires that the MySQL service be running.
 
 
 ## Data Ingester Microservice :
