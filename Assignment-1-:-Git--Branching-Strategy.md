@@ -1,9 +1,11 @@
+# Git Branching Strategy
 
-main --> a(assignment number)-(service)-release --> a(assignment number)-(service)-develop--> a(assignment number)-(service)-feature1
+main --> a\<assignment-number\>-\<service\>-\<release\> --> a\<assignment-number\>-\<service\>-develop--> a\<assignment-number\>-\<service\>-<feature-name>
 
-- a(assignment number)-(service)-release: Home work Release branch 
-- a(assignment number)-(service)-develop: Development branch 
-- a(assignment number)-(service)-feature1: Feature Branch 
+
+- a\<assignment-number\>-\<service\>-\<release\> : Home work Release branch 
+- a\<assignment-number\>-\<service\>-develop: Development branch 
+- a\<assignment-number\>-\<service\>-<feature-name>: Feature Branch 
 
 
 ## Example : 
