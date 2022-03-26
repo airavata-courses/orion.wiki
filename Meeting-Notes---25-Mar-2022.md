@@ -1,6 +1,6 @@
 ## Status
 
-- [ ] Data Ingestor (existing ingestor) for MERRA data - Ramya 
+- [ ] Data Ingestor (existing ingestor) for MERRA data
 - [ ] Data Conversion (new microservice) for converting MERRA data into cloud friendly format. What's cloud friendly format? 
 - [ ] Data Storage on Jetstream: Converted data has to be stored here. How? Discuss.
 - [x] Messaging queue  
