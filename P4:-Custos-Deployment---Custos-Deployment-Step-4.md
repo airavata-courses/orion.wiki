@@ -1,4 +1,4 @@
-## Custos Deployment - Final Step
+## Custos Deployment Step 4 
 
 [Back to Home](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment)
 
