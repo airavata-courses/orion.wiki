@@ -274,3 +274,13 @@ The output would be of the form
     "status": "ACTIVE"
 }
 ```
+
+### References
+
+We referred the deployment steps of Team Scapsulators. Following are the 2 links for the same:-
+
+- https://github.com/airavata-courses/scapsulators/tree/custos-deployment-development/custos
+
+- https://github.com/airavata-courses/scapsulators/tree/development-custos-build
+
+We also got some guidance from [Thank you Team Neo](https://github.com/airavata-courses/neo)
