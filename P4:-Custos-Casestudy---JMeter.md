@@ -58,3 +58,16 @@ We requested the details of 10 users with 10 seconds of ramp-up period. We were 
 
 
 
+### Get Status
+
+We requested the user status of 10 users with 10 seconds of ramp-up period. We were able to receive a 100% success rate.
+
+![Get Status - Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_status/status_01.png)
+
+![Get Status - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_status/status_02.png)
+
+![Get Status - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_status/status_03.png)
+
+
+
+
