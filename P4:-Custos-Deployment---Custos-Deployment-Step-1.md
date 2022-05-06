@@ -91,3 +91,7 @@ From the above output, we have to take the port associated with 443 (https) and 
 > The output of the above command should show all the pods in running or completed state. The deployments and services should also be running
 
 > Create password. Username is password. The url and username are prompted to set the password.
+
+### References
+
+[Team Terra](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1#known-issue)
