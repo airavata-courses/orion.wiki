@@ -1,5 +1,7 @@
 ## Custos Deployment Step 1 - Rancher Setup
 
+[Back to Home](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment)
+
 > There was an issue in the setup for the custos deployment when Rancher was setup in Jetstream 2. The following steps are done in Jetstream 1 instances
 
 ### Setup SSH on all the nodes
@@ -94,4 +96,4 @@ From the above output, we have to take the port associated with 443 (https) and 
 
 ### References
 
-[Team Terra](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1#known-issue)
+[Thanks to Team Terra](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1#known-issue)
