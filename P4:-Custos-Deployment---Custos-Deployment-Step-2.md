@@ -21,7 +21,9 @@
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/2-1.png)
 
-3. Select
+3. Select the network provider as Calico
+
+> Selecting the default provider was causing issues. Fixed this by referring to [Team Terra] (https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/2-2.png)
 
