@@ -43,3 +43,9 @@ Once the attempts on Jetstream 2 did not succeed, we tried to deploy the custos 
 `kubectl apply -f custos-keycloak.yaml -n keycloak`
 
 2. The bitnami folder that is created while installation had to be deleted everytime we tried to restart the entire setup.
+
+## Observations
+
+1. The custos-messaging-core-service is constantly in the CrashBackLoopOff state even after successfull deployment. We are unsure of the consequences of this on the application.
+
+2. The performance of the application on deployment did not seem to perform too well and gave a failure percentage of about 97% for 1000 users on stress testing
