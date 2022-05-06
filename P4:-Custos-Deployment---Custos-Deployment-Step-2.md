@@ -11,7 +11,7 @@
       b. Add the public key to the `authorized_keys` file in the `.ssh` folder in the VM's
 3. Setup password for the VM's using the command `sudo passwd <username_for_vm>`
 
-### Setting up the Master Node
+### Setting up the Nodes
 
 1. Click on Add cluster on the top right corner and select Existing Nodes
 
@@ -72,3 +72,9 @@
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/18.png)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/19.png)
+
+The Configuration of clusters on Rancher is completed.
+
+### References
+
+[Thank you Team Terra](https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher)
