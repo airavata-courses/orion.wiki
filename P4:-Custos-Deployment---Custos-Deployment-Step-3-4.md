@@ -39,16 +39,48 @@ The output should look like the following screenshot
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/4.png)
 
+6. After this step, we can verify if the vault is working by checking the url:
+
+https://js-157-10.jetstream-cloud.org/ui/vault/init
+
+Modify the host name with your host name
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/7.png)
+
+7. Enter the `key stores` values as `5` and `key threshold` value as `3` and initialize
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/8.png)
 
+8. Click on continue to unseal
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/9.png)
 
+You will get a json in the following format:-
+
+```
+{
+  "keys": [
+  ],
+  "keys_base64": [
+  ],
+  "root_token": ""
+}
+```
+
+9. Copy the first key, second key and third key in order and unseal them one at a time
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/10.png)
+
+10. After the keys are used to unseal, enter the token from the above json to login
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/11.png)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/12.png)
+
+11. The pod-vault-0 should now be running. This can be verified by the following command.
+
+```
+kubectl get all -n vault
+```
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/vault/13.png)
