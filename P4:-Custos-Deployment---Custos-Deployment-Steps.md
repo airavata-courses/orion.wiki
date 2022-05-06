@@ -13,3 +13,7 @@
 - [Deploy Consul](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment---Custos-Deployment-Step-3-3)
 - [Deploy Vault](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment---Custos-Deployment-Step-3-4)
 - [Deploy mysql](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment---Custos-Deployment-Step-3-5)
+
+### References
+
+[Thank you Team Scapsulators](https://github.com/airavata-courses/scapsulators/tree/custos-deployment-development)
