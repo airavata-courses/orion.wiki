@@ -1,4 +1,4 @@
-## Custos Deployment Step 2 - Custos Setup
+## Custos Deployment Step 3 - Custos Setup
 
 [Back to Home](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment)
 
