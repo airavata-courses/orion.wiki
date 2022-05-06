@@ -5,3 +5,4 @@
 - [Custos Deployment](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment)
 - [Python client configuration to demonstrate Custos functioning](https://github.com/airavata-courses/orion/wiki/P4%3A-Python-client-configuration-to-demonstrate-Custos-functioning)
 - [Testing Strategy](https://github.com/airavata-courses/orion/wiki/P4:-Testing-Strategy)
+- [Architecture Understanding and Improvement Suggestions](https://github.com/airavata-courses/orion/wiki/P4:-Architecture-Improvements)
