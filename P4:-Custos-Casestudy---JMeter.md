@@ -14,10 +14,21 @@ Our starting point for tests is 10 Users, and with a ramp-up period of 10 second
 
 We were able to add all 10 users and received a 100% success rate.
 
-![Add Users Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_01.png)
+![Add Users Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users/add_users_01.png)
 
-![Add Users - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_03.png)
+![Add Users - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users/add_users_03.png)
 
-![Add Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_04.png)
+![Add Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users/add_users_04.png)
 
+
+
+### Enable Users
+
+We enabled 10 users with 10 seconds of ramp-up period. We were able to receive a 100% success rate.
+
+![Enable Users - Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/enable_users/enable_01.png)
+
+![Enable Users - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/enable_users/enable_02.png)
+
+![Enable Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/enable_users/enable_03.png)
 
