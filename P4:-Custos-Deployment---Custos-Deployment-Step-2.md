@@ -55,6 +55,8 @@
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/9.png)
 
+8. Copy the generated command and run on the node for the worker to be created. The outputs are also given below.
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/10.png)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/11.png)
