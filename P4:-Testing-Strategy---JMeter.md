@@ -2,8 +2,6 @@
 
 [Back to Project 4 Home](https://github.com/airavata-courses/orion/wiki/Project-4:-Case-Study---Apache-Airavata-Custos)
 
-## Testing Custos
-
 We have tested it for 10 requests to establish that the system is functional.
 
 ### For 10 requests
