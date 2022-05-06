@@ -29,3 +29,19 @@ Modify the file and save.
 5. Install helm using `sudo snap`
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Initial%20Steps/7.png)
+
+6. Create the namespaces, custos, keycloak and vault using the following commands
+
+```
+create namespace custos
+create namespace keycloak
+create namespace vault
+```
+
+![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/keycloak/17.png)
+
+7. Create a hashicorp directory and give `777` permission
+
+![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/keycloak/18.png)
+
+![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/keycloak/19.png)
