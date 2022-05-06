@@ -9,3 +9,4 @@ Custos is a software framework that provides common security operations for scie
 - The microservice's endpoints are exposed through the envoy side car which takes care of the conversion of the rest calls to gRPC messages
 
 ## Observations and suggestions
+- During the custos deployment we observed that the pod custos-messaging-core-service  was frequently in crash back loop off status. We are not sure if its an expected behaviour. If it isnt then that particular service a little bit of extra attention
