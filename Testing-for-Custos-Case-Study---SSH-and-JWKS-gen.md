@@ -2,11 +2,11 @@
 
 We tested the SSH and JWKS generation.
 
-![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_group/add_01.png)
+![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/ssh_gen/ssh_01.png)
 
-![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_group/add_02.png)
+![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/ssh_gen/ssh_02.png)
 
-![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_group/add_03.png)
+![SSH generation](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/ssh_gen/ssh_03.png)
 
 
 And JWKS generation:
