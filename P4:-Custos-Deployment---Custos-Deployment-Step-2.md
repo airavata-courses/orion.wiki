@@ -13,6 +13,8 @@
 
 ### Setting up the Master Node
 
+1. Click on Add cluster on the top right corner and select Existing Nodes
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/1.png)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/2-1.png)
