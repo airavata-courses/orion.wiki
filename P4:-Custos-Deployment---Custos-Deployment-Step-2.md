@@ -47,9 +47,11 @@
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/7.png)
 
-6. Wait for a while until the provisioning is completed and the master node is started and active.
+6. Wait for a while until the provisioning is completed and the master node is started and active. Once it is active, click on the 3 dots on the right hand side of the cluster and click on edit.
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/8.png)
+
+7. Scroll till the bottom of the page and add the ip and the node name for the 2nd VM as worker node.
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/9.png)
 
