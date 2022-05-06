@@ -65,13 +65,9 @@
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/13.png)
 
-![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/14.png)
+> Perform similar steps as above to create the second worker node as well.
 
-![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/15.png)
-
-![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/16.png)
-
-![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/17.png)
+9. The final Rancher UI should have the 3 nodes showing in the cluster and it should be active.
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/18.png)
 
