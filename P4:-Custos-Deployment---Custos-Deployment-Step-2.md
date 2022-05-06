@@ -27,6 +27,12 @@
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/2-2.png)
 
+4. Select etcd, Contol Plane and worker for the Master node.<br/> 
+
+Click on advanced options.<br/>
+
+Add the ip address of your master node and the node name.<br/>
+
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/3.png)
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/4.png)
