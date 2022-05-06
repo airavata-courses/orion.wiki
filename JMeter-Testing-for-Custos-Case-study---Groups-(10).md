@@ -19,3 +19,28 @@ We sent 10 requests to add groups with 10 different users with 10 seconds of ram
 
 ![Add Groups - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_group/add_03.png)
 
+
+### Update Groups
+
+We sent 10 requests to update groups with 10 different `group_id`s with 10 seconds of ramp-up period. We were able to receive a 100% success rate.
+
+![Update Groups - Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/update_group/update_01.png)
+
+![Update Groups - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/update_group/update_02.png)
+
+![Update Groups - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/update_group/update_03.png)
+
+
+
+### Get All Groups
+
+We sent a request to get all Groups and were able to retrieve all the groups.
+
+
+![Get Groups - Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_groups/get_01.png)
+
+![Get Groups - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_groups/get_02.png)
+
+![Get Groups - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_groups/get_03.png)
+
+
