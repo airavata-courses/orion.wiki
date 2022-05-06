@@ -40,7 +40,7 @@ create namespace vault
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/keycloak/17.png)
 
-7. Create a hashicorp directory and give `777` permission
+7. Create a hashicorp directory and give `777` permission on all the 3 VM's
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/keycloak/18.png)
 
