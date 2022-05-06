@@ -7,3 +7,17 @@ Generate Mock data from sources such as [Mockaroo](https://mockaroo.com).
 The User data we generated was as follows:
 ![Mockaroo User Data](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/mockaroo_users.png)
 
+### Add Users 
+
+Our starting point for tests is 10 Users, and with a ramp-up period of 10 seconds. This ensures that the REST endpoint is functional for a series of calls.
+
+
+We were able to add all 10 users and received a 100% success rate.
+
+![Add Users Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_01.png)
+
+![Add Users - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_03.png)
+
+![Add Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/add_users_04.png)
+
+
