@@ -29,11 +29,15 @@
 
 4. Select etcd, Contol Plane and worker for the Master node.<br/> 
 
-Click on advanced options.<br/>
+   Click on advanced options.<br/>
 
-Add the ip address of your master node and the node name.<br/>
+   Add the ip address of your master node and the node name.<br/>
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/3.png)
+
+5. A command is generated below based on the above settings.<br/>
+  
+   This command is to be run on the Master node. The outputs are also given below.<br/>
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/Rancher%20Setup/4.png)
 
