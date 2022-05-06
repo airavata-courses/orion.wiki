@@ -50,7 +50,7 @@ https://js-157-10.jetstream-cloud.org:31701/auth
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/custos/6.png)
 
-At this step, we created a new VM for the maven installation. This can be done from your local machine as well. Refer [this]() for creating new VM for the maven installation.
+At this step, we created a new VM for the maven installation. This can be done from your local machine as well. Refer [this](https://github.com/airavata-courses/orion/wiki/P4:-Custos-Deployment---Custos-Deployment-Step-4---mavenVM) for creating new VM for the maven installation.
 
 ![img](https://github.com/airavata-courses/orion/blob/a4-documents/documents/custos-deployment/InstallationSteps/custos/7.png)
 
