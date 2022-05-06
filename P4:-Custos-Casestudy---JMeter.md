@@ -45,3 +45,16 @@ We disabled 10 users with 10 seconds of ramp-up period. We were able to receive 
 ![Disable Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/disable_users/disable_03.png)
 
 
+
+### Get Users
+
+We requested the details of 10 users with 10 seconds of ramp-up period. We were able to receive a 100% success rate.
+
+![Get Users - Response](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_users/get_01.png)
+
+![Get Users - Summary Report](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_users/get_02.png)
+
+![Get Users - View Results](https://raw.githubusercontent.com/airavata-courses/orion/a4-documents/documents/custos_testing/get_users/get_03.png)
+
+
+
